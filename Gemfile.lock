@@ -29,12 +29,6 @@ GEM
       erubi (~> 1.11)
       rails-dom-testing (~> 2.2)
       rails-html-sanitizer (~> 1.6)
-    activemodel (8.0.2)
-      activesupport (= 8.0.2)
-    activerecord (8.0.2)
-      activemodel (= 8.0.2)
-      activesupport (= 8.0.2)
-      timeout (>= 0.4.0)
     activesupport (8.0.2)
       base64
       benchmark (>= 0.3)
@@ -174,18 +168,8 @@ GEM
       rubocop-rails (>= 2.30)
     ruby-progressbar (1.13.0)
     securerandom (0.4.1)
-    sequel (5.94.0)
-      bigdecimal
-    sqlite3 (2.7.4)
-      mini_portile2 (~> 2.8.0)
-    sqlite3 (2.7.4-aarch64-linux-gnu)
-    sqlite3 (2.7.4-arm-linux-gnu)
-    sqlite3 (2.7.4-arm64-darwin)
-    sqlite3 (2.7.4-x86_64-darwin)
-    sqlite3 (2.7.4-x86_64-linux-gnu)
     stringio (3.1.7)
     thor (1.4.0)
-    timeout (0.4.3)
     tzinfo (2.0.6)
       concurrent-ruby (~> 1.0)
     unicode-display_width (3.1.4)
@@ -209,13 +193,10 @@ PLATFORMS
 
 DEPENDENCIES
   actioncable (>= 7.1.0)
-  activerecord (>= 7.1.0)
   appraisal
   pry
   railties (>= 7.1.0)
   rubocop-rails-omakase
-  sequel
-  sqlite3 (~> 2.7.4)
   tidewave!
 
 BUNDLED WITH

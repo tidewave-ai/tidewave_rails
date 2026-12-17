@@ -10,8 +10,6 @@ require "pathname"
 require "rack/mock_request"
 require "stringio"
 require "action_controller/railtie"
-require "active_record"
-require "sequel"
 require "tidewave"
 
 module TidewaveRailtieTestApp
@@ -42,11 +40,3 @@ end
 
 TidewaveRailtieTestApp::Application.initialize! unless TidewaveRailtieTestApp::Application.initialized?
 Rails.backtrace_cleaner.remove_silencers!
-ActiveRecord::Base.establish_connection(adapter: "sqlite3", database: ":memory:")
-Sequel::Model.db = Sequel.sqlite
-
-class TidewaveActiveRecordTestCase < Minitest::Test
-end
-
-class TidewaveSequelTestCase < Minitest::Test
-end

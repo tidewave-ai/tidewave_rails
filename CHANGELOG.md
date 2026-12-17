@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## Unreleased
+
+* Remove `execute_sql_query` tool. Use `project_eval` to query the database through your models instead
+
 ## v0.9.1 (2026-10-25)
 
 * Return `instructions` in the MCP initialize response, describing the tools and when each is relevant

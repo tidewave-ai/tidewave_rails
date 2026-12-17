@@ -8,16 +8,10 @@ require "pathname"
 require "rack/request"
 require "tidewave/version"
 require "tidewave/tool"
-require "tidewave/database_adapter"
 require "tidewave/magic_bytes"
 require "tidewave/railtie" if defined?(Rails::Railtie)
 
 class Tidewave
-  module DatabaseAdapters
-    # This module is defined here to ensure it's available for autoloading.
-    # Individual adapters are loaded on-demand in database_adapter.rb.
-  end
-
   module Tools
     # This module is defined here to ensure it's available for autoloading.
   end
@@ -81,7 +75,6 @@ class Tidewave
 
     What is available and when each is relevant:
     - project_eval: run Ruby inside the running app: models, queries, any expression or snippet. Relevant whenever you would otherwise write a script or start `rails runner` or a console.
-    - execute_sql_query: query the development database directly. Relevant when the answer is in the database (counts, rows, what a record looks like).
     - get_source_location: where a class, module or method is defined, across the app and every gem, including Rails itself. Uses runtime information, so it works even across meta-programming. Use when you know the exact name and would otherwise grep
     - get_docs: documentation for a class, module or method, app or dependency, for the exact versions this app has installed.
   TEXT

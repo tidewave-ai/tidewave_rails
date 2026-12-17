@@ -6,7 +6,6 @@ Your agent will be able to use this MCP server to talk to your running Rails app
 
 - execute code in the context of the running app (like a Rails console for agents)
 - read the app's live logs
-- query your development database
 - get source locations of classes and methods
 - read documentation pinned to the exact gem versions your app depends on
 
@@ -57,14 +56,6 @@ Evaluates Ruby code in the context of your running application, with access to i
 [![project_eval demo](docs/assets/project_eval-poster.png)](https://asciinema.org/a/v0Bs9WtOUARzewC3)
 
 Your agent can use it when it would rather run code than assume behavior, grounding its next step in what the running app actually does. For example, calling a method to see what comes back or reproducing a failing code path against live app state to debug it.
-
-### `execute_sql_query`
-
-Runs a SQL query against your app's development database and returns the rows to the agent.
-
-[![execute_sql_query demo](docs/assets/execute_sql_query-poster.png)](https://asciinema.org/a/qJtkEDf2YAPqjBHI)
-
-Your agent can use it to run any SQL against your development database. For example, ask it to insert some test records to see how a page looks with realistic data. Or, after a create action, the agent can verify whether the record was saved with the expected values.
 
 ### `get_docs`
 
