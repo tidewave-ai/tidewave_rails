@@ -1,7 +1,8 @@
 # CHANGELOG
 
-## Unreleased
+## v0.9.2 (2026-12-22)
 
+* Default remote access to false (GHSA-9fvq-2m75-4m4w). Note Rails by default does not bind to 0.0.0.0 and this setting does not override that. This is an additional check that was disabled by default but enabled now
 * Remove `execute_sql_query` tool. Use `project_eval` to query the database through your models instead
 
 ## v0.9.1 (2026-10-25)
